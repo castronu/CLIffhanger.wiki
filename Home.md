@@ -1,0 +1,9 @@
+TASKS:
+
+* CLIFF-1: On the client part of the app (core.js), parse the config and generate the corresponding html tag elements in the index.html.
+
+* CLIFF-2: On the server side, create the full command string using values from the html form, execute the command and return the exit code to the client.
+
+* CLIFF-3: On the server side, if the command return with 0, tail from the log and push the data to the client in a dedicated template.
+             
+
