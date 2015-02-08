@@ -10,3 +10,6 @@ TASKS:
 
 * CLIFF-5: Add a monitor to check if the process il live or dead
              
+* CLIFF-6: Add validation on arguments
+
+* CLIFF-7: Add security
