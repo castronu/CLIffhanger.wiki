@@ -7,4 +7,6 @@ TASKS:
 * CLIFF-3: On the server side, if the command return with 0, tail from the log and push the data to the client in a dedicated template. -> DONE
 
 * CLIFF-4: Return the PID and kill the command from client
+
+* CLIFF-5: Add a monitor to check if the process il live or dead
              
