@@ -1,6 +1,6 @@
 TASKS:
 
-* CLIFF-1: On the client part of the app (core.js), parse the config and generate the corresponding html tag elements in the index.html. -> DONE
+* <del>CLIFF-1</del>: On the client part of the app (core.js), parse the config and generate the corresponding html tag elements in the index.html. -> DONE
 
 * CLIFF-2: On the server side, create the full command string using values from the html form, execute the command and return the exit code to the client. -> DONE
 
