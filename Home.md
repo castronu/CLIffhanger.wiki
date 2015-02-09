@@ -1,10 +1,10 @@
 TASKS:
 
-* <del>CLIFF-1</del>: On the client part of the app (core.js), parse the config and generate the corresponding html tag elements in the index.html. -> DONE
+* <del>CLIFF-1</del>: On the client part of the app (core.js), parse the config and generate the corresponding html tag elements in the index.html. 
 
-* CLIFF-2: On the server side, create the full command string using values from the html form, execute the command and return the exit code to the client. -> DONE
+* <del>CLIFF-2</del>: On the server side, create the full command string using values from the html form, execute the command and return the exit code to the client. 
 
-* CLIFF-3: On the server side, if the command return with 0, tail from the log and push the data to the client in a dedicated template. -> DONE
+* <del>CLIFF-3</del>: On the server side, if the command return with 0, tail from the log and push the data to the client in a dedicated template. 
 
 * CLIFF-4: Return the PID and kill the command from client
 
