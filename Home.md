@@ -6,9 +6,11 @@ TASKS:
 
 * <del>CLIFF-3</del>: On the server side, if the command return with 0, tail from the log and push the data to the client in a dedicated template. 
 
-* CLIFF-4: Return the PID and kill the command from client
+* <del>CLIFF-4</del>: Return the PID and kill the command from client
 
-* CLIFF-5: Add a monitor to check if the process il live or dead
+* <del>CLIFF-5</del>: Add a monitor to check if the process il live or dead
+
+* CLIFF-5.1: Add "mode" with nasted option 
              
 * CLIFF-6: Add validation on arguments
 
