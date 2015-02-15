@@ -11,7 +11,9 @@ TASKS:
 * <del>CLIFF-5</del>: Add a monitor to check if the process il live or dead
 
 * <del>CLIFF-6</del>: Add "mode" with nasted option 
-             
+  
+* CLIFF-7: Bugfix: pass to the server the argument for a text input
+           
 * CLIFF-7: Add validation on arguments
 
 * CLIFF-8: Add security
