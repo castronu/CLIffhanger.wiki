@@ -10,8 +10,8 @@ TASKS:
 
 * <del>CLIFF-5</del>: Add a monitor to check if the process il live or dead
 
-* CLIFF-5.1: Add "mode" with nasted option 
+* <del>CLIFF-6</del>: Add "mode" with nasted option 
              
-* CLIFF-6: Add validation on arguments
+* CLIFF-7: Add validation on arguments
 
-* CLIFF-7: Add security
+* CLIFF-8: Add security
